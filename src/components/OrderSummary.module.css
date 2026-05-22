@@ -1,0 +1,488 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  width: 429px;
+  flex-shrink: 0;
+}
+
+/* ── Shared card base ── */
+.card,
+.card2 {
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+}
+
+/* ── Card 1: Order Summary ── */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 32px;
+  gap: 16px;
+}
+
+.cardTitle {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: #111827;
+  width: 100%;
+}
+
+/* Plan box */
+.planBox {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px 24px;
+  gap: 8px;
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid rgba(67, 136, 255, 0.3);
+  box-shadow: 0px 1px 3px rgba(0,0,0,0.1), 0px 1px 2px -1px rgba(0,0,0,0.1);
+  border-radius: 4px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.planGlow {
+  position: absolute;
+  width: 96px;
+  height: 96px;
+  right: 5px;
+  top: -8px;
+  background: rgba(67, 136, 255, 0.1);
+  filter: blur(20px);
+  border-radius: 50%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.planRow {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 29px;
+  width: 100%;
+  z-index: 1;
+  position: relative;
+}
+
+.planPriceBlock {
+  display: flex;
+  align-items: center;
+  padding-bottom: 8px;
+}
+
+.planPricePara {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.planAmount {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 36px;
+  color: #111827;
+}
+
+.planPeriod {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #6B7280;
+}
+
+.planMeta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 16px;
+}
+
+.planMetaInner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.planContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+}
+
+.planTagRow {
+  margin-bottom: 2px;
+}
+
+.planTag {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #1977F2;
+}
+
+.planName {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #111827;
+}
+
+.planCredits {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #6B7280;
+  z-index: 2;
+  position: relative;
+}
+
+/* Upgrade button */
+.upgradeBtn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0;
+  gap: 8px;
+  width: 100%;
+  height: 42px;
+  background: rgba(67, 120, 255, 0.05);
+  border: 1px solid rgba(67, 111, 255, 0.3);
+  border-radius: 24px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.upgradeBtn:hover { background: rgba(67, 120, 255, 0.1); }
+
+.upgradeBtnIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upgradeBtnText {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #1977F2;
+}
+
+/* ── Card 2: Wallet + Coupon + Totals ── */
+.card2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 14px 32px 32px;
+  gap: 12px;
+}
+
+/* Wallet Row */
+.walletRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 4px;
+  gap: 12px;
+}
+
+.walletLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.walletIcon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  background: rgba(239, 246, 255, 0.3);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.walletInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.walletTitle {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #111827;
+}
+
+.walletAmt {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  color: #6B7280;
+}
+
+/* Apply btn (shared) */
+.applyBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 12px;
+  height: 34px;
+  background: transparent;
+  border: 1px solid rgba(49, 113, 255, 0.2);
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #1977F2;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s;
+  flex-shrink: 0;
+}
+.applyBtn:hover { background: rgba(25, 119, 242, 0.06); }
+
+/* Divider */
+.divider {
+  width: 100%;
+  height: 1px;
+  background: #E5E7EB;
+}
+
+/* Coupon Section */
+.couponSection {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  box-shadow: 0px 1px 3px rgba(0,0,0,0.1), 0px 1px 2px -1px rgba(0,0,0,0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.couponHeader {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  cursor: pointer;
+  border-bottom: 1px solid #E5E7EB;
+  user-select: none;
+}
+
+.couponHeaderLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.couponTitle {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #111827;
+}
+
+/* Coupon body */
+.couponBody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background: rgba(243, 244, 246, 0.1);
+}
+
+.couponInputRow {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  width: 100%;
+}
+
+.couponInput {
+  flex: 1;
+  padding: 8px 12px;
+  height: 38px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #111827;
+  outline: none;
+  transition: border-color 0.15s;
+  min-width: 0;
+}
+.couponInput::placeholder { color: #6B7280; }
+.couponInput:focus { border-color: #1977F2; }
+
+/* Coupon items */
+.couponItem {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  gap: 8px;
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #EAEAEA;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+  isolation: isolate;
+  position: relative;
+}
+.couponItemActive { border-color: #1977F2; }
+
+.couponItemLeft {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.couponItemText {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.couponCode {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #111827;
+}
+
+.couponDesc {
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #6B7280;
+}
+
+/* Radio */
+.radioOuter {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid #1977F2;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: border-width 0.1s;
+}
+.radioOuterActive {
+  border-width: 4px;
+}
+.radioInner {
+  /* hidden when border is thick */
+  display: none;
+}
+
+/* Breakdown */
+.breakdown {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 0 16px;
+  gap: 16px;
+  width: 100%;
+}
+
+.breakRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.breakLabel {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #6B7280;
+}
+
+.breakValue {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #000000;
+}
+
+/* Total row */
+.totalRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid #E5E7EB;
+  width: 100%;
+}
+
+.totalLabel {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #111827;
+}
+
+.totalValue {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 32px;
+  color: #1977F2;
+}
+
+
+/* Proceed button */
+.proceedBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px 0;
+  width: 100%;
+  height: 43px;
+  background: #1977F2;
+  border-radius: 4px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+}
+.proceedBtn:hover { background: #1565D8; }
+.proceedBtn:active { transform: scale(0.99); }
+
+@media (max-width: 760px) {
+  .sidebar { width: 100%; }
+}

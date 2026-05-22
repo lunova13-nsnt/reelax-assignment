@@ -1,0 +1,83 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #F9FAFB;
+}
+
+.body {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 20px 48px;
+}
+
+.main {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+  width: 1120px;
+  max-width: 100%;
+}
+
+/* Success overlay */
+.successOverlay {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #F9FAFB;
+}
+
+.successCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 48px 56px;
+  text-align: center;
+  max-width: 420px;
+  width: 100%;
+}
+
+.successIcon { margin-bottom: 8px; }
+
+.successTitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.successSub {
+  font-size: 14px;
+  color: #6B7280;
+  line-height: 1.6;
+}
+
+.successBtn {
+  margin-top: 8px;
+  padding: 12px 32px;
+  background: #1977F2;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.successBtn:hover { background: #1565D8; }
+
+@media (max-width: 1140px) {
+  .main { width: 100%; flex-wrap: wrap; justify-content: center; }
+}
+
+@media (max-width: 760px) {
+  .body { padding: 16px 12px 32px; }
+  .main { flex-direction: column; align-items: stretch; gap: 16px; }
+}
